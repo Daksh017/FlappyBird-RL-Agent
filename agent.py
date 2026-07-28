@@ -14,8 +14,8 @@ def run(self, is_training = True,render = False ):
         
     env = gym.make("FlappyBird-v0", render_mode="human" if render else None)
     
-    num_states = env.observation_space.shape[0] #Input Dim
-    num_actions = env.action_space.n   # Output Dims
+    num_states = env.observation_space.shape[0] #Input Dimensions
+    num_actions = env.action_space.n   # Output Dimensions
     
     policy_dqn = DQN(num_states, num_actions).to(device)
     state, _ = env.reset()
